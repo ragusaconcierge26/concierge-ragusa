@@ -96,7 +96,7 @@ if prompt := st.chat_input("Scrivi qui la tua domanda..."):
 
         with st.spinner("Sto scrivendo..."):
             response = client.models.generate_content(
-                model="gemini-2.5-flash",
+                model="gemini-2.5-flash-lite",
                 contents=storico_chat,
                 config=types.GenerateContentConfig(
                     system_instruction=system_prompt,
