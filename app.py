@@ -39,8 +39,8 @@ STRUTTURE = {
         - Parcheggio: Posto auto riservato gratuito nel cortile interno.
         - Extra: Noleggio bici gratuito per gli ospiti; escursioni in barca a vela dal Porto Turistico su prenotazione.
         """
-    }
-},"corteibla": {
+    },
+    "corteibla": {
         "nome": "La Corte Di Ibla - Ragusa",
         "citta": "Ragusa Ibla",
         "info": """
@@ -53,7 +53,8 @@ STRUTTURE = {
         - Parcheggio: Situato in zona ZTL con parcheggio limitato nelle vicinanze; consigliato parcheggiare nelle aree di sosta appena fuori dalla ZTL di Ibla.
         - Culla: Disponibile gratuitamente su richiesta.
         """
-    },
+    }
+}
 
 query_params = st.query_params
 struttura_id = query_params.get("id", "demo").lower()
@@ -100,7 +101,7 @@ if prompt := st.chat_input("Scrivi qui la tua domanda..."):
     if not api_key:
         st.error("Configurazione in corso: inserisci GEMINI_API_KEY nei Secrets di Streamlit.")
     else:
-        client = genai.Client(api_key=api_key)
+        client = genai.Client(api_key=api_key.strip())
         
         storico_chat = ""
         for m in st.session_state.messages:
