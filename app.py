@@ -40,7 +40,20 @@ STRUTTURE = {
         - Extra: Noleggio bici gratuito per gli ospiti; escursioni in barca a vela dal Porto Turistico su prenotazione.
         """
     }
-}
+},"corteibla": {
+        "nome": "La Corte Di Ibla - Ragusa",
+        "citta": "Ragusa Ibla",
+        "info": """
+        - Indirizzo: Via XI Febbraio 55, nel cuore di Ragusa Ibla (zona ZTL, vicinissimo al Duomo di San Giorgio e ai Giardini Iblei).
+        - Check-in: dalle 13:00 alle 20:00. Per arrivi tardivi comunicare l'orario in anticipo.
+        - Check-out: entro le 10:30. Deposito bagagli gratuito disponibile dopo il check-out su richiesta.
+        - Wi-Fi: Gratuito in tutta la struttura (password fornita all'arrivo).
+        - Dotazioni in camera: Aria condizionata, bollitore elettrico, macchina del caffè, terrazza panoramica.
+        - Transfer Aeroporto: Servizio navetta da/per l'Aeroporto di Comiso (24 km) disponibile su richiesta a pagamento.
+        - Parcheggio: Situato in zona ZTL con parcheggio limitato nelle vicinanze; consigliato parcheggiare nelle aree di sosta appena fuori dalla ZTL di Ibla.
+        - Culla: Disponibile gratuitamente su richiesta.
+        """
+    },
 
 query_params = st.query_params
 struttura_id = query_params.get("id", "demo").lower()
